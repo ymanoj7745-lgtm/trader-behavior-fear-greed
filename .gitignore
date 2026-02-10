@@ -1,0 +1,18 @@
+# Ignore Python cache files 
+__pycache__/ 
+*.pyc 
+ 
+# Ignore Jupyter checkpoints 
+.ipynb_checkpoints/ 
+ 
+# Ignore Gradle and build folders 
+.gradle/ 
+build/ 
+ 
+# Ignore OS files 
+.DS_Store 
+Thumbs.db 
+ 
+# Ignore virtual environment folders 
+env/ 
+venv/ 
